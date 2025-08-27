@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  nav {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  ul.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  ul.navbar li {
+    display: inline;
+    margin: 0 20px;
+  }
+  
+  ul.navbar li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+  
+  ul.navbar li a:hover {
+    color: #555;
+  }
+  
+  /* Hero Section */
+  .hero-section {
+    position: relative;
+    text-align: center;
+    color: #000;
+    background-image: url("bg.avif"); /* Add the background image of the bar */
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .hero-section .content {
+    background-color: rgba(
+      255,
+      255,
+      255,
+      0.9
+    ); /* White background with opacity */
+    padding: 40px;
+    border: 5px solid #3182ce; /* Border color similar to the blue in the logo */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    width: 60%;
+  }
+  
+  .hero-section .content p {
+    font-size: 18px;
+    color: #666;
+    letter-spacing: 1px;
+    margin: 10px 0;
+  }
+  
+  .hero-section .logo {
+    width: 200px; /* Adjust size of the logo image */
+    margin-bottom: 20px;
+  }
